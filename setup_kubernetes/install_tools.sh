@@ -15,7 +15,6 @@ if ! command -v docker &>/dev/null; then
 
   echo "👤 Adding current user to docker group..."
   sudo usermod -aG docker "$USER"
-  newgrp docker
 
   echo "✅ Docker installed and user added to docker group."
 else
